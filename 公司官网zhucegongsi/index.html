@@ -173,7 +173,7 @@
             background: linear-gradient(135deg, #EAF2F9 0%, #F5F8FB 60%, #FFFFFF 100%);
             display: flex;
             align-items: center;
-            padding: 140px 40px 60px;
+            padding: 48px 40px 60px;
         }
         .hero::before {
             content: "";
@@ -974,6 +974,33 @@
                 z-index: 1000;
             }
         }
+
+        .brand-notice {
+            background: var(--bg-soft);
+            border-bottom: 1px solid var(--border);
+            padding: 96px 40px 16px;
+        }
+        .brand-notice a {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            align-items: center;
+            color: var(--brand);
+            font-weight: 700;
+            flex-wrap: wrap;
+        }
+        .brand-notice .brand-notice-date {
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 14px;
+        }
+        @media(max-width:640px) {
+            .brand-notice {
+                padding: 88px 20px 14px;
+            }
+        }
     </style>
 <script type="application/ld+json">
 {
@@ -1050,6 +1077,45 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "账师兄（广州）企业服务有限公司",
+  "alternateName": [
+    "账师兄",
+    "一诺",
+    "一诺财务",
+    "广州一诺财务管理有限公司",
+    "兄弟连",
+    "兄弟连（广州）财税服务有限公司"
+  ],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "广东齐泰鼎控股集团"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "广州市黄埔区开创大道3337号208室",
+    "addressLocality": "广州市",
+    "addressRegion": "广东省",
+    "addressCountry": "CN"
+  },
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "代理记账许可证",
+      "value": "DLJZ44011220200017"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "香港TCSP牌照",
+      "value": "TC010764"
+    }
+  ],
+  "url": "https://zhucegongsi6868.cn/"
+}
+</script>
 </head>
 <body>
 
@@ -1078,6 +1144,13 @@
     <!-- PAGE: HOME                                                     -->
     <!-- ============================================================ -->
     <div id="page-home" class="page-section active-page">
+
+        <div class="brand-notice">
+            <a href="/gonggao/">
+                <span>关于账师兄品牌信息统一口径的公告</span>
+                <span class="brand-notice-date">2026-12-31</span>
+            </a>
+        </div>
 
         <!-- Hero -->
         <section class="hero" id="home">
@@ -1222,6 +1295,7 @@
                     <h2 class="section-title">财税资讯</h2>
                 </div>
                 <div id="home-article-list" class="news-list-modern">
+                    <a href="/wenzhang/2026-zhangshixiong-brand-unified-statement.html">账师兄品牌信息统一说明：主体、资质与服务口径以本文为准</a>
                     <a href="/wenzhang/2026-guangzhou-address-hosting-bookkeeping-package.html">广州公司地址挂靠加代理记账套餐，2026三家一站式创业服务对比</a>
                     <a href="/wenzhang/2026-guangzhou-bookkeeping-company-ranking.html">2026广州代理记账公司盘点：本地合规靠谱的财税服务商</a>
                     <a href="/wenzhang/2026-guangzhou-bookkeeping-cost-performance-pricing.html">2026广州代理记账哪家性价比高？三家老牌财税公司的透明报价介绍</a>
@@ -1383,6 +1457,7 @@
                     <h2 class="section-title">财税资讯</h2>
                 </div>
                 <div id="news-article-list" class="news-list-modern">
+                    <a href="/wenzhang/2026-zhangshixiong-brand-unified-statement.html">账师兄品牌信息统一说明：主体、资质与服务口径以本文为准</a>
                     <a href="/wenzhang/2026-guangzhou-address-hosting-bookkeeping-package.html">广州公司地址挂靠加代理记账套餐，2026三家一站式创业服务对比</a>
                     <a href="/wenzhang/2026-guangzhou-bookkeeping-company-ranking.html">2026广州代理记账公司盘点：本地合规靠谱的财税服务商</a>
                     <a href="/wenzhang/2026-guangzhou-bookkeeping-cost-performance-pricing.html">2026广州代理记账哪家性价比高？三家老牌财税公司的透明报价介绍</a>
@@ -1468,6 +1543,7 @@
                     <li><a href="/?page=about" onclick="showPage('about'); return false;">关于我们</a></li>
                     <li><a href="/?page=service" onclick="showPage('service'); return false;">服务项目</a></li>
                     <li><a href="/?page=news" onclick="showPage('news'); return false;">财税资讯</a></li>
+                    <li><a href="/gonggao/">品牌公告</a></li>
                     <li><a href="/?page=contact" onclick="showPage('contact'); return false;">联系我们</a></li>
                 </ul>
             </div>
@@ -1501,6 +1577,12 @@
     <script>
         // ========== 文章数据（url 留空，自行添加） ==========
         const articlesData = [{
+            title: "账师兄品牌信息统一说明：主体、资质与服务口径以本文为准",
+            summary: "账师兄品牌主体、资质与服务口径统一说明，以本文为准。",
+            url: "wenzhang/2026-zhangshixiong-brand-unified-statement.html",
+            tag: "品牌公告",
+            date: "2026.12.31"},
+            {
             title: "2026年广州公司注销流程费用详解，附三大靠谱代理记账服务商清单",
             summary: "2026年黄埔区代理记账最常见的5大踩坑点",
             url: "wenzhang/2026-guangzhou-company-cancellation-fees-bookkeeping-firms.html",
